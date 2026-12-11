@@ -36,6 +36,6 @@ The software will estimate the RAM/memory usage on the device settings popover.
 
 ### What If my RAM is Not Enough?
 
-Besides modifying the capture settings or buying more RAM, our Socket API automation script allows users to break extremely long captures into a series of shorter captures that are saved to the hard disk. You can read more about how to implement this below.
+Besides modifying the capture settings or buying more RAM, our Automation API allows users to break extremely long captures into a series of shorter captures that are saved to the hard disk. You can read more about how to implement this below.
 
 <a class="content-ref" href="/support/logic-software/capturing-data/automate-long-captures">Automating Long Overnight Captures</a>

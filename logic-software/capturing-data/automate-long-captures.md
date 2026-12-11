@@ -32,11 +32,11 @@ There are several ways to reduce or manage the memory usage of the software, whi
 
 Another way of getting around memory limitation issues with long captures is to use our Python Automation API to automate the process of taking several shorter captures, saving them, and then starting more captures. That will allow you to break a single long capture into a series of shorter captures with only small gaps between captures.
 
-The software includes a system for automating normal software interactions such as changing capture settings, starting captures, saving files, or exporting data. Please see our [Python Automation API documentation](https://saleae.github.io/logic2-automation/) for more information and for an example script.
+The software includes a system for automating normal software interactions such as changing capture settings, starting captures, saving files, or exporting data. Please see our [Python Automation API documentation](https://docs.saleae.com/automation) for more information and for an example script.
 
 **Sending your Captured Data to External Applications**
 
-Once a capture is complete, the captured data will still reside in the Logic 2 software. In order to access that data from an external application for further processing, you can export that to a file and then load that file into your application. Our [sample Python script here](https://saleae.github.io/logic2-automation/getting_started.html) provides an example for exporting the raw captured data, as well as the contents of the Data Table, after the capture is complete.
+Once a capture is complete, the captured data will still reside in the Logic 2 software. In order to access that data from an external application for further processing, you can export that to a file and then load that file into your application. Our [sample Python script here](https://docs.saleae.com/automation/guides/getting-started) provides an example for exporting the raw captured data, as well as the contents of the Data Table, after the capture is complete.
 
 **Known Limitations with the Automation API Approach**
 
@@ -60,8 +60,7 @@ from datetime import datetime
 import threading
 
 # Connect to the running Logic 2 Application on port `10430`.
-# Alternatively you can use automation.Manager.launch() to launch a new Logic 2 process - see
-# the API documentation for more details.
+# or, use Manager.launch(headless=True) to skip the Logic 2 software and use the headless backend, which has even lower overhead.
 # Using the `with` statement will automatically call manager.close() when exiting the scope. If you
 # want to use `automation.Manager` outside of a `with` block, you will need to call `manager.close()` manually.
 with automation.Manager.connect(port=10430) as manager:
