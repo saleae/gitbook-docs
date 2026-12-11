@@ -15,7 +15,7 @@ Mirroring analog measurements, Digital measurements allow you to write python co
 
 
 
-## SDK
+## Plugins
 
 ### [Protocol Analyzer SDK (C++)](/support/extensions-api/protocol-analyzer-sdk/protocol-analyzer-sdk)
 
@@ -23,10 +23,6 @@ Logic 2 comes with [23 built-in protocol analyzers](/support/protocol-analyzers/
 
 ## API
 
-### [Logic 2 Automation (Python)](https://saleae.github.io/logic2-automation/)
+### [Logic 2 Automation (Python)](https://docs.saleae.com/automation)
 
-The Logic 2 Automation API allows you to record, analyze, export, and save captures using Saleae’s Logic 2 software and USB Logic Analyzers (Logic 8, Pro 8, and Pro 16). Saleae provides a python library, as well as direct gRPC ([https://grpc.io/](https://grpc.io/))  support, which can be used directly from any gRPC supported language (C#, C++, Java, Javascript, Go, etc.)
-
-### [Logic MSO Automation (Python)](https://docs.saleae.com/mso-api/)
-
-Our new headless Logic MSO Automation API enables direct Python control of the Logic MSO hardware through a lightweight library. This streamlined approach is ideal for data collection and analysis when the digital protocol decoders found in Logic 2 are not needed.
+The Logic 2 Automation API allows you to record, analyze, export, and save captures using Saleae's Devices (Logic 8, Pro 8, Pro 16, and Logic MSO). Saleae provides a python library, as well as direct gRPC ([https://grpc.io/](https://grpc.io/))  support, which can be used directly from any gRPC supported language (C#, C++, Java, Javascript, Go, etc.)

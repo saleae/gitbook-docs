@@ -16,7 +16,7 @@ After the single, long capture is complete, it’s possible to use the trigger f
 
 This solution requires programming experience.
 
-The Saleae socket API supports automating tasks in the software such as starting and saving captures or exporting data. More information on that can be found below.
+The Saleae Automation API supports automating tasks in the software such as starting and saving captures or exporting data. More information on that can be found below.
 
 <a class="content-ref" href="/support/extensions-api/automation-api/automation">Automation API - Logic 2</a>
 

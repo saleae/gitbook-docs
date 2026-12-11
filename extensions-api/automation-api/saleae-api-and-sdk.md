@@ -5,18 +5,16 @@ The Protocol Analyzer SDK allows for third parties to develop their own protocol
 
 <a href="/support/extensions-api/protocol-analyzer-sdk/protocol-analyzer-sdk" class="content-ref">Protocol Analyzer SDK</a>
 
-Neither API provides real-time access to the raw data, and neither API can interact with the hardware without the Saleae Logic software running.
-
-If you are looking for something like real-time data access, the best option is to either use the socket API to automate the capture and export processes or access the data through the analyzer API.
+If you are looking for something like real-time data access, the best option is to either use the automation API to automate the capture and export processes or access the data through the analyzer API.
 
 ### Automation API
 
-Our Automation API is intended to make it easy for the Logic 2 software to be controlled via a Python script. You can find more details in the [Logic 2 Automation API docs](https://saleae.github.io/logic2-automation/).
+Our Automation API is intended to make it easy for Saleae devices to be controlled via a Python script. You can find more details in the [Logic 2 Automation API docs](https://docs.saleae.com/automation).
 
 #### About Legacy Logic 1.x Support
 
 <div class="callout callout-warning">
-<p>Due to the official release of the newer <a href="https://saleae.github.io/logic2-automation/">Logic 2 Automation API</a>, we have officially ended support for our Legacy Logic 1.x Automation API. We highly recommend existing users who currently use our legacy Socket API automation utility in the past with Logic 1.x to migrate their automation utility to Logic 2 using our new Automation API above. Please <a href="/contact">contact us</a> if you need help with that.</p>
+<p>Due to the official release of the newer <a href="https://docs.saleae.com/automation">Logic 2 Automation API</a>, we have officially ended support for our Legacy Logic 1.x Automation API. We highly recommend existing users who currently use our legacy Socket API automation utility in the past with Logic 1.x to migrate their automation utility to Logic 2 using our new Automation API above. Please <a href="/contact">contact us</a> if you need help with that.</p>
 </div>
 
 A link to our Legacy Logic 1.x Automation Utility is provided below for reference.

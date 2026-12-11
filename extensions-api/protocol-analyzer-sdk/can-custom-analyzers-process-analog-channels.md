@@ -1,8 +1,8 @@
 The Analyzer SDK does not have the ability to process analog channels.
 
-If you need the ability to run code against the analog data, the best option is to export that data to a file and then process it in a separate application or script. There are a number of export options in the Saleae software, and the process of capturing and exporting can be automated using out automation socket API.
+If you need the ability to run code against the analog data, the best option is to export that data to a file and then process it in a separate application or script. There are a number of export options in the Saleae software, and the process of capturing and exporting can be automated using our Automation API.
 
-Socket API details are below.
+Automation API details are below.
 
 <a class="content-ref" href="/support/extensions-api/automation-api/automation">Automation API - Logic 2</a>
 

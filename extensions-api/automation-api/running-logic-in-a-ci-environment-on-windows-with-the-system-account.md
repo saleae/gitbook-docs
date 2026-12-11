@@ -1,6 +1,6 @@
-If you’re setting up a CI environment using the Logic software and hardware, such as with GitLab CI/CD or GitHub Actions, it’s common to install a local runner on the machine where the Logic hardware is connected. These runners can run under either a local user account or the Windows SYSTEM account.
+If you're setting up a CI environment using the Logic software and hardware, such as with GitLab CI/CD or GitHub Actions, it's common to install a local runner on the machine where the Logic hardware is connected. These runners can run under either a local user account or the Windows SYSTEM account.
 
-When using the SYSTEM account on Windows, there is an additional step required to ensure that Logic runs correctly. This is because the SYSTEM account operates in an environment without a desktop, which can cause issues with the software’s GPU process.
+When using the SYSTEM account on Windows, there is an additional step required to ensure that Logic runs correctly. This is because the SYSTEM account operates in an environment without a desktop, which can cause issues with the software's GPU process.
 
 ## Problem Statement
 
@@ -22,8 +22,8 @@ This additional `--disable-gpu` flag ensures that Logic can operate in the SYSTE
 
 ## Additional Notes
 
-* If you’re running Logic under a local user account, the `--disable-gpu` flag is not required. You can simply use `Logic.exe --automation`.
+* If you're running Logic under a local user account, the `--disable-gpu` flag is not required. You can simply use `Logic.exe --automation`.
 * Always ensure that your CI runner has the necessary permissions to access the Logic hardware connected to your machine.
-* For further details on setting up Logic in CI environments, refer to our [Automation API Documentation here](https://saleae.github.io/logic2-automation/).
+* For further details on setting up Logic in CI environments, refer to our [Automation API Documentation here](https://docs.saleae.com/automation).
 
 If you encounter any issues or have questions, please [contact our support team](/contact).

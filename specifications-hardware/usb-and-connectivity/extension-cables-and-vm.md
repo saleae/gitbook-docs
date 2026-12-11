@@ -59,7 +59,7 @@ For initial connectivity issues, see the description section.
 
 **Wireless Options**
 
-There are no wireless solutions available for USB 2.0. The only way to record data with a Saleae device wirelessly would require an x86 battery-powered PC running a supported OS with USB 2.0 high-speed ports and a wireless network connection. Then, either remote desktop or the Saleae socket API could be used from a remote computer to capture data.
+There are no wireless solutions available for USB 2.0. The only way to record data with a Saleae device wirelessly would require an x86 battery-powered PC running a supported OS with USB 2.0 high-speed ports and a wireless network connection. Then, either remote desktop or the Saleae Automation API could be used from a remote computer to capture data.
 
 **Software/Hardware Connection Description**
 
